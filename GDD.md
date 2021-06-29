@@ -103,7 +103,7 @@ en la parte izquierda para mover el tanque y en la parte derecha para controlar 
 ![mobile-controls](https://user-images.githubusercontent.com/5584976/123794260-f1733580-d8e2-11eb-942a-254bc4c67447.png)
 ## Arte visual
 
-El arte del videojuego tiene una fuerte inspiración en videojuegos con temática de batalla espacial como Star Wars Battlefront. Además, un patrón que se repite en el diseño tanto de la interfaz como en la nave es el fuego. Este fue añadido como seña identificativa del juego para distinguirse de lo metálico/desgastado de juegos del estilo, y de paso, darle un toque más “edgy” al diseño. 
+El arte del videojuego tiene una fuerte inspiración en videojuegos con temática de batalla espacial como Star Wars Battlefront. Además, un patrón que se repite en el diseño tanto de la interfaz como en la nave es el fuego. Este fue añadido como seña identificativa del juego para distinguirse de lo metálico/desgastado de juegos del estilo, y de paso, darle un toque más “edgy” al diseño.
 ### Nave
 
 El jugador controlará un tanque de estilo hovercraft que irá flotando por la superficie. Este consta de un campo de fuerza transparente, un lanzamisiles y un cañón de disparo como armas de ataque y defensa. Se buscaron referencias de tanques espaciales como los de la franquicia de videojuegos de Star Wars. Estos son algunos ejemplos:
@@ -152,11 +152,14 @@ La segunda arma secundaria es el lanzamisiles. Cuando se tiene en su poder los m
 </p>
 
 ### Escenario
-*parte de David*
 
-<p align="center">
-  <img src="https://github.com/Candle-Games/pestis/wiki/images/pestis-tutorial-scene.png">
-</p>
+Estos son algunos de los escenarios generados aleatoriamente.
+
+![terrain08](https://user-images.githubusercontent.com/5584976/123842726-63fb0a00-d911-11eb-8cc3-8d45a6791d1e.png)
+![terrain10](https://user-images.githubusercontent.com/5584976/123842732-65c4cd80-d911-11eb-9da8-1f2fd41f586e.png)
+![terrain11](https://user-images.githubusercontent.com/5584976/123842737-665d6400-d911-11eb-93b4-ae1f82f28fa1.png)
+![terrain12](https://user-images.githubusercontent.com/5584976/123842738-66f5fa80-d911-11eb-8f57-cb32a2484e85.png)
+
 
 ## UX/UI
 
