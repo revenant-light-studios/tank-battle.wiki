@@ -33,7 +33,7 @@ El juego se puede jugar en cualquier dispositivo que disponga de un navegador Ch
 
 > *Esta tabla contiene los dispositivos, navegadores y versiones donde se ha probado el juego, es posible que funcione en versiones ligeramente anteriores pero no se puede  garantizar.
 
-### Influencias
+### Influencia
 
 > ***TODO: redactar***
 
