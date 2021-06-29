@@ -47,7 +47,7 @@ El juego se puede jugar en cualquier dispositivo que disponga de un navegador Ch
 
 ## Gameplay
 
-### Armas
+### Armas
 
 * **Arma principal**: los tanques cuentan con un cañón laser, con una tasa de disparo elevada y un daño menor que el de las armas secundarias.
 
@@ -56,7 +56,7 @@ El juego se puede jugar en cualquier dispositivo que disponga de un navegador Ch
 
   * **Bombas de fragmentación**: Bomba de neutrones que se fragmenta en pequeñas bombas que se despliegan en un arco de 365º. Dispone de una mira que permite calibrar la distancia que alcanzarán las bombas fragmentadas.
 
-### Escudos
+### Escudos
 
 * **Campo de fuerza**: el primer escudo defensivo del tanque es su campo de fuerza. Se extiende en forma de cúpula alrededor del tanque y lo protege contra todo tipo de amenazas. Una vez que se agota, por los disparos recibidos, no se regenera.
 
