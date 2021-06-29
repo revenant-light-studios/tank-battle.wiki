@@ -1,6 +1,4 @@
-Bienvenido al GDD de Tank Battle (codename)
-
-# Pestis (codename) Game Design Document
+# Tank Battle Game Design Document
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -98,4 +96,4 @@ En dispositivos desktop también existe la posibilidad de controlar el tanque co
 En dispositivos móviles y tabletas el juego se controla mediante dos joysticks virtuales,
 en la parte izquierda para mover el tanque y en la parte derecha para controlar la torreta. Así mismo hay en la parte derecha del interfaz botones para disparar el arma principal, el arma secundaria y fijar el tanque enemigo. También hay botones en la parte izquierda del interfaz para obtener la ayuda de controles y para acceder al menú de pausa.
 
- [[./images/mobile-controls.png|alt=mobile controls]]
+![mobile-controls](https://user-images.githubusercontent.com/5584976/123794260-f1733580-d8e2-11eb-942a-254bc4c67447.png)
