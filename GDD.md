@@ -43,7 +43,25 @@ https://www.epicgames.com/fortnite/es-ES/home
 
 ## Modelo de negocio y forma de monetización
 
-> ***TODO: redactar***
+<p>Buscamos un modelo de negocios que se asemeje al "Freemium" donde se le ofrecería al usuario todo el apartado jugable
+de forma totalente gratuita y una multitud de assets: modelos, texturas y sonidos para los tanques y las armas de acceso 
+premium</p>
+
+<p>El videoujuego contará con su propia moneda la cual únicamente se puede conseguir jugando o mediante microtransacciones</p>
+
+<p>El usuario podrá acceder a ese apartado estético de dos formas:</p>
+
+* **Oferta semanal**: Bloque semanal de assets aleatorios accesible únicamente con la moneda del juego
+
+* **SeassonPass**: Al usuario se le ofrece un bloque de assets de manetra trimestral a los que solo se puede tener acceso 
+mediante el pase de temporada. Si no se adquiere el pase de temporada el número de assets a los que se pueden acceder se
+disminuyen considerablemente.
+
+<p>Otro apartado que tenemos en cuenta para obtener financiación es el Crowfunding, donde se le ofrecerán a todos los 
+usuarios que nos apoyen la beta anticipada del juego y además, en función del tamaño de la donación, se regalarán
+skins limitadas</p>
+
+![Captura](https://user-images.githubusercontent.com/43583536/124156873-6dfb4500-da98-11eb-843a-b36430932566.JPG)
 
 ## Historia / contexto
 
