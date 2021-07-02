@@ -16,7 +16,7 @@
 ### Resumen de las mecánicas base
 
 <p>El juego se plantea como un Battle Royale clásico, de 2 a 20 jugadores en una arena generada de forma aleatoria. Cada
-jugador deberá luchar por eliminar a sus enemigos y sobrevivir, solo puede quedar uno. </p>
+jugador deberá luchar por eliminar a sus enemigos y sobrevivir, solo puede quedar uno.</p>
  
  <p>Se lanzan a los jugadores a la aleatoria de forma totalmente esparcida y en igualdad de condiciones, con simplemente un tanque que puede moverse y disparar.
     A lo largo de la arena se distribuirán mejoras que otorgarán ventaja a aquel jugador que la recoja (boost de velocidad, armas secundarias con más daño…). El manejo del tanque junto con la gestión de estos recursos son el factor clave para poder alcanzar la gloria y ser el último con vida. ¿Podrás serlo tú?
