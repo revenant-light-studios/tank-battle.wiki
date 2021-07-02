@@ -101,16 +101,18 @@ En dispositivos móviles y tabletas el juego se controla mediante dos joysticks 
 en la parte izquierda para mover el tanque y en la parte derecha para controlar la torreta. Así mismo hay en la parte derecha del interfaz botones para disparar el arma principal, el arma secundaria y fijar el tanque enemigo. También hay botones en la parte izquierda del interfaz para obtener la ayuda de controles y para acceder al menú de pausa.
 
 ![mobile-controls](https://user-images.githubusercontent.com/5584976/123794260-f1733580-d8e2-11eb-942a-254bc4c67447.png)
+
 ## Arte visual
 
 El arte del videojuego tiene una fuerte inspiración en videojuegos con temática de batalla espacial como Star Wars Battlefront. Además, un patrón que se repite en el diseño tanto de la interfaz como en la nave es el fuego. Este fue añadido como seña identificativa del juego para distinguirse de lo metálico/desgastado de juegos del estilo, y de paso, darle un toque más “edgy” al diseño. 
+
 ### Nave
 
 El jugador controlará un tanque de estilo hovercraft que irá flotando por la superficie. Este consta de un campo de fuerza transparente, un lanzamisiles y un cañón de disparo como armas de ataque y defensa. Se buscaron referencias de tanques espaciales como los de la franquicia de videojuegos de Star Wars. Estos son algunos ejemplos:
 
 Referencia 1            |  Referencia 2
 :-------------------------:|:-------------------------:
-<img src="https://gyazo.com/c3979d4b9091c1266753690821861a58.png" width="450"/> |  <img src="https://gyazo.com/7001755d252b1fa120d746466c523d68.png" width="400"/>
+<img src="https://gyazo.com/c3979d4b9091c1266753690821861a58.png" width="450"/> |  <img src="https://gyazo.com/7001755d252b1fa120d746466c523d68.jpg" width="400"/>
 
 Partiendo de esta base, se empezó abocetando la nave, creando varios diseños diferentes:
 
@@ -121,7 +123,7 @@ Partiendo de esta base, se empezó abocetando la nave, creando varios diseños d
 Después de eso, se eligió uno de los diseños anteriores para ser el definitivo. Una vez escogido, se escogió la paleta de colores y se pintó el diseño para trasladarlo más tarde a Blender para tenerlo como referencia:
 
 <p align="center">
-  <img src="https://gyazo.com/80d8bdd6147542e2eca0b64b3e0424e8.png" width="600">
+  <img src="https://gyazo.com/80d8bdd6147542e2eca0b64b3e0424e8.jpg" width="600">
 </p>
 
 Posteriormente, se empezó el modelado de la nave, siendo el modelo sin texturizado este:
@@ -135,6 +137,7 @@ Finalmente, se crearon las mallas de UVs y se procedió al texturizado de la nav
 <p align="center">
   <img src="https://gyazo.com/affa11d9fd57275e651ee3e7979c0c08.png" width="600">
 </p>
+
 #### Armas secundarias: Bomba de átomos
 
 La primera arma secundaria es la bomba de átomos. Esta bomba es una granada que se fragmenta al explotar y al chocar con una superficie. Esta bomba simula un átomo que explota y sus componentes se esparcen hacia el enemigo:
@@ -152,11 +155,7 @@ La segunda arma secundaria es el lanzamisiles. Cuando se tiene en su poder los m
 </p>
 
 ### Escenario
-*parte de David*
 
-<p align="center">
-  <img src="https://github.com/Candle-Games/pestis/wiki/images/pestis-tutorial-scene.png">
-</p>
 
 ## UX/UI
 
@@ -167,18 +166,21 @@ La segunda arma secundaria es el lanzamisiles. Cuando se tiene en su poder los m
 <p align="center">
   <img src="https://gyazo.com/e5d8eac019f2b515a49ad14a3498d875.png" width="600">
 </p>
+
 <p align="center">
-<img src=”https://gyazo.com/7dfb2d2ca360d4218f7da38040d45378.png” width="600">
+    <img src="https://gyazo.com/7dfb2d2ca360d4218f7da38040d45378.png" width="600">
 </p>
+
 ### Pantalla de Créditos
 
 <p align="center">
   <img src="https://gyazo.com/6a4d5070aa37c71cb888ab7fcbd9455d.png" width="600">
 </p>
+
 ### Salas
 
 <p align="center">
-  <img src=" https://gyazo.com/ecd920ac448c186437cec13e6086c6c9.png" width="600">
+  <img src="https://gyazo.com/ecd920ac448c186437cec13e6086c6c9.png" width="600">
 </p>
 
 ### Pantalla de Configuración
@@ -190,7 +192,7 @@ La segunda arma secundaria es el lanzamisiles. Cuando se tiene en su poder los m
 ### Pantalla de Juego
 
 <p align="center">
-  <img src=" https://gyazo.com/cb8a10e11f07dea4a6ddb1c540080fae.png" width="600">
+  <img src="https://gyazo.com/cb8a10e11f07dea4a6ddb1c540080fae.png" width="600">
 </p>
 
 ### Pantallas e interfaces de usuario versión móvil
@@ -200,11 +202,13 @@ La segunda arma secundaria es el lanzamisiles. Cuando se tiene en su poder los m
 <p align="center">
   <img src="https://gyazo.com/45b424b5f6e0c5c3deb142094bfecba0.png" width="600">
 </p>
+
 ### Pantalla de Créditos
 
 <p align="center">
   <img src="https://gyazo.com/f65f7b23f0bf2fc5235993f84c6b2c9c.png" width="600">
 </p>
+
 ### Salas
 
 <p align="center">
@@ -222,6 +226,7 @@ La segunda arma secundaria es el lanzamisiles. Cuando se tiene en su poder los m
 <p align="center">
   <img src=" https://gyazo.com/ba623017efe77fd03c6f34bdca39a847.png" width="600">
 </p>
+
 ### Pantalla de Pausa
 <p align="center">
   <img src="https://gyazo.com/ef5fc6cabb99a82ed7238908932544a6.png" width="600">
