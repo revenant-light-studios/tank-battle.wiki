@@ -15,7 +15,12 @@
 
 ### Resumen de las mecánicas base
 
-El juego se plantea como un Battle Royale clásico, de 1 a 10 jugadores en una arena generada de forma aleatoria. Cada jugador deberá luchar por eliminar a sus enemigos al y sobrevivir, solo uno puede quedar.
+<p>El juego se plantea como un Battle Royale clásico, de 2 a 20 jugadores en una arena generada de forma aleatoria. Cada
+ jugador deberá luchar por eliminar a sus enemigos y sobrevivir, solo puede quedar uno. </p>
+ 
+ <p>Se lanzan a los jugadores a la aleatoria de forma totalmente esparcida y en igualdad de condiciones, con simplemente un tanque que puede moverse y disparar.
+    A lo largo de la arena se distribuirán mejoras que otorgarán ventaja a aquel jugador que la recoja (boost de velocidad, armas secundarias con más daño…). El manejo del tanque junto con la gestión de estos recursos son el factor clave para poder alcanzar la gloria y ser el último con vida. ¿Podrás serlo tú?
+</p>
 
 ### Plataformas
 
@@ -191,16 +196,45 @@ Estos son algunos de los escenarios generados aleatoriamente.
 <p align="center">
 <img src=”https://gyazo.com/7dfb2d2ca360d4218f7da38040d45378.png” width="600">
 </p>
+<p>Se muestran las principales acciones y datos del jugador relacionadas con el juego en línea</p>
+
+<p>El usuario podrá realizar las siguientes acciones:</p>
+
+* Asignarse un nombre con el que los demás jugadores podrán identificarle en las partidas
+* Seleccionar la partida (privada o pública)
+* Unirse a una partida privada
+* Navegar hacia la pantalla de Ajustes o de Créditos
+
 ### Pantalla de Créditos
 
 <p align="center">
   <img src="https://gyazo.com/6a4d5070aa37c71cb888ab7fcbd9455d.png" width="600">
 </p>
-### Salas
+
+<p>Se muestran al usuario todos los miembros del equipo y las tareas que han desarrollado en la creación del juego</p>
+
+<p>El usuario podrá navegar hacia la pantalla del Menú Principal o de Créditos</p>
+
+### Salas Públicas
 
 <p align="center">
   <img src=" https://gyazo.com/ecd920ac448c186437cec13e6086c6c9.png" width="600">
 </p>
+
+<p>Se muestran los nombres de todos los usuarios que estén conectados a esa partida que va a comenzar. Cuando en la sala
+hay sufiecientes jugadores comenzará una cuenta atrás tras la que empezará la partida </p>
+
+<p>El usuario podrá abandonar la sala para volver al Menú Principal y navegar hacia la pantalla de Créditos o Ajustes</p>
+
+### Salas Privadas
+
+<p>Se muestran los nombres de todos los usuarios que estén conectados a la partida además de las configuración
+que tendrá la partida a comenzar y el código de sala para poder unirse</p>
+
+<p>El usuario podrá abandonar la sala para volver al Menú Principal, navegar hacia la pantalla de Créditos o Ajustes y
+ en el caso de que el usuario sea el Host, podrá modificar los parámetros de la partida además de ser el encargado de 
+ comenzarla</p>
+
 
 ### Pantalla de Configuración
 
@@ -208,11 +242,29 @@ Estos son algunos de los escenarios generados aleatoriamente.
   <img src="https://gyazo.com/5cf3e245bb48969e6c28a27f9411fa66.png" width="600">
 </p>
 
+<p>Se muestran los principales ajustes del juego</p>
+
+<p>El usuario podrá configurar el volumen (general, efectos de sonido y música) y personalizar las teclas asignadas para
+las diferentes acciones de la partida (Arma Principal, Arma Secundaria, Fijar Enemigo, Abrir Ayuda, Abrir
+Pausa, Acelerar, Marcha Atrás, Rotar el Tanque hacia la Derecha y Rotar el Tanque hacia la Izquierda) y navegar
+hacia la pantalla de Menú Principal o Créditos</p>
+
 ### Pantalla de Juego
 
 <p align="center">
   <img src=" https://gyazo.com/cb8a10e11f07dea4a6ddb1c540080fae.png" width="600">
 </p>
+
+<p>Al usuario se le muestra información acerca de los jugadores que quedan vivos en la partida, el estado de salud de su
+campo de fuerza y vida al lado de un mini mapa que lo ubica dentro del escenario y la salud del campo de fuerza y de la vida
+de los tanque enemigos que tenga en el campo de visión.</p>
+
+<p>El usuario tiene la opción de abrir la ayuda contextual donde se le recuerdan los diferentes controles y mecánicas 
+que tiene en la partida</p>
+
+<p>También tiene la opción de abrir el menú de pausa donde podrá abandonar la aprtida sin necesidad de terminarla</p>
+<p>En el caso de que el jugador muera pasará al modo espectador donde tendrá acceso a las cámaras de los demás jugadores 
+que siguen vivos pudiendo alternar entre todas ellas</p>
 
 ### Pantallas e interfaces de usuario versión móvil
 
@@ -221,22 +273,55 @@ Estos son algunos de los escenarios generados aleatoriamente.
 <p align="center">
   <img src="https://gyazo.com/45b424b5f6e0c5c3deb142094bfecba0.png" width="600">
 </p>
+
+<p>Se muestran las principales acciones y datos del jugador relacionadas con el juego en línea</p>
+
+<p>El usuario podrá realizar las siguientes acciones:</p>
+
+* Asignarse un nombre con el que los demás jugadores podrán identificarle en las partidas
+* Seleccionar la partida (privada o pública)
+* Unirse a una partida privada
+* Navegar hacia la pantalla de Ajustes o de Créditos
+
 ### Pantalla de Créditos
 
 <p align="center">
   <img src="https://gyazo.com/f65f7b23f0bf2fc5235993f84c6b2c9c.png" width="600">
 </p>
-### Salas
+
+<p>Se muestran al usuario todos los miembros del equipo y las tareas que han desarrollado en la creación del juego</p>
+
+<p>El usuario podrá navegar hacia la pantalla del Menú Principal o de Créditos</p>
+
+### Salas Públicas
 
 <p align="center">
   <img src=" https://gyazo.com/f645e569e1df5a474c039b972647df19.png" width="600">
 </p>
+
+<p>Se muestran los nombres de todos los usuarios que estén conectados a esa partida que va a comenzar. Cuando en la sala
+hay sufiecientes jugadores comenzará una cuenta atrás tras la que empezará la partida </p>
+
+<p>El usuario podrá abandonar la sala para volver al Menú Principal y navegar hacia la pantalla de Créditos o Ajustes</p>
+
+
+### Salas Privadas
+
+<p>Se muestran los nombres de todos los usuarios que estén conectados a la partida además del código de sala para poder unirse</p>
+
+<p>El usuario podrá abandonar la sala para volver al Menú Principal, navegar hacia la pantalla de Créditos o Ajustes y
+ en el caso de que el usuario sea el Host será el encargado de comenzarla</p>
 
 ### Pantalla de Configuración
 
 <p align="center">
   <img src="https://gyazo.com/e990974374afb1059077dbf3d8eed974.png" width="600">
 </p>
+
+<p>Se muestran los principales ajustes del juego</p>
+
+<p>El usuario podrá configurar el volumen (general, efectos de sonido y música), modificar los parámetros de las partidas
+  privadas en las que sea el host y navegar hacia la pantalla de Menú Principal o Créditos</p>
 
 ### Pantalla de Juego
 
@@ -247,3 +332,19 @@ Estos son algunos de los escenarios generados aleatoriamente.
 <p align="center">
   <img src="https://gyazo.com/ef5fc6cabb99a82ed7238908932544a6.png" width="600">
 </p>
+
+<p>Al usuario se le muestra información acerca de los jugadores que quedan vivos en la partida, el estado de salud de su
+campo de fuerza y vida al lado de un mini mapa que lo ubica dentro del escenario y la salud del campo de fuerza y de la vida
+de los tanque enemigos que tenga en el campo de visión. También tiene distribuidos a lo largo de la parte baja-media de la
+pantalla los botones con los que podrá abrir la ayuda contextual, la pausa, fijar a un enemigo y disparar las armas.</p>
+
+<p>Para activar el joystick de movimiento el usuario deberá pulsar cualquier parte de la mitad izquierda
+de la pantalla, mientras que para activar el de apuntado, debera pulsar la parte derecha.</p>
+
+<p>La ayuda contextual recuerda al usuario los diferentes controles y mecánicas que tiene en la partida</p>
+
+<p>En el menú de pausa podrá abandonar la partida sin necesidad de terminarla.</p>
+
+<p>En el caso de que el jugador muera pasará al modo espectador donde tendrá acceso a las cámaras de los demás jugadores 
+que siguen vivos pudiendo alternar entre todas ellas</p>
+
