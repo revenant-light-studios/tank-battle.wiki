@@ -11,7 +11,9 @@
 
 "Tank battle" es un juego de combate/battle royale multijugador mediante tanques futuristas, estilo hovercraft similar a los tanques AAT de Star Wars, en un entorno desertico/lunar con reminiscencias de la superficie marciana.
 
-![node](https://static.wikia.nocookie.net/starwars/images/c/c9/AAT_BF2.png/revision/latest/scale-to-width-down/1000?cb=20170825000512|alt=AAT-Tank)
+<p align="center">
+    <img src="https://static.wikia.nocookie.net/starwars/images/c/c9/AAT_BF2.png/revision/latest/scale-to-width-down/1000?cb=20170825000512|alt=AAT-Tank" width="600"/>
+</p>
 
 ### Resumen de las mecánicas base
 
@@ -383,10 +385,6 @@ hay sufiecientes jugadores comenzará una cuenta atrás tras la que empezará la
 </p>
 <p align="center">
   <img src="https://user-images.githubusercontent.com/43583536/124351037-62bf2b00-dbf8-11eb-8b3f-78402d91ca0f.JPG" width="600">
-</p>
-### Pantalla de Pausa
-<p align="center">
-  <img src="https://gyazo.com/ef5fc6cabb99a82ed7238908932544a6.png" width="600">
 </p>
 
 <p>Al usuario se le muestra información acerca de los jugadores que quedan vivos en la partida, el estado de salud de su
