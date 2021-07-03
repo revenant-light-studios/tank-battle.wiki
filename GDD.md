@@ -141,6 +141,12 @@ usuarios que nos apoyen la beta anticipada del juego y un conjunto de skins limi
 
 * **Chasis reforzado**: el chasis está reforzado contra impactos de armas. Puede recibir un número de disparos limitado que depende del tipo de arma empleada. Una vez que se destruye, el tanque es vulnerable a cualquier impacto.
 
+### PowerUps
+
+* **Duplicador de Velocidad**: se duplica por dos la velocidad del tanque durante 30 segundos
+
+* **Escudo**: recupera el escudo completo del tanque
+
 ### Controles del juego
 
 En dispositivos de escritorio, el juego se controla mediante teclado y ratón. Los controles de juego en este caso son completamente personalizables desde el interfaz de ajustes del juego.
