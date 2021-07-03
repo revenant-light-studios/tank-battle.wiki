@@ -3,6 +3,7 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
+
 - [Visión general](#visi%C3%B3n-general)
   - [Concepto](#concepto)
   - [Resumen de las mecánicas base](#resumen-de-las-mec%C3%A1nicas-base)
@@ -21,19 +22,19 @@
   - [Escenario](#escenario)
 - [UX/UI](#uxui)
   - [Pantallas e interfaces de usuario versión escritorio](#pantallas-e-interfaces-de-usuario-versi%C3%B3n-escritorio)
-  - [Pantalla Menú Principal](#pantalla-men%C3%BA-principal)
-  - [Pantalla de Créditos](#pantalla-de-cr%C3%A9ditos)
-  - [Salas Públicas](#salas-p%C3%BAblicas)
-  - [Salas Privadas](#salas-privadas)
-  - [Pantalla de Configuración](#pantalla-de-configuraci%C3%B3n)
-  - [Pantalla de Juego](#pantalla-de-juego)
+    - [Pantalla Menú Principal](#pantalla-men%C3%BA-principal)
+    - [Pantalla de Créditos](#pantalla-de-cr%C3%A9ditos)
+    - [Salas Públicas](#salas-p%C3%BAblicas)
+    - [Salas Privadas](#salas-privadas)
+    - [Pantalla de Configuración](#pantalla-de-configuraci%C3%B3n)
+    - [Pantalla de Juego](#pantalla-de-juego)
   - [Pantallas e interfaces de usuario versión móvil](#pantallas-e-interfaces-de-usuario-versi%C3%B3n-m%C3%B3vil)
-  - [Pantalla Menú Principal](#pantalla-men%C3%BA-principal-1)
-  - [Pantalla de Créditos](#pantalla-de-cr%C3%A9ditos-1)
-  - [Salas Públicas](#salas-p%C3%BAblicas-1)
-  - [Salas Privadas](#salas-privadas-1)
-  - [Pantalla de Configuración](#pantalla-de-configuraci%C3%B3n-1)
-  - [Pantalla de Juego](#pantalla-de-juego-1)
+    - [Pantalla Menú Principal](#pantalla-men%C3%BA-principal-1)
+    - [Pantalla de Créditos](#pantalla-de-cr%C3%A9ditos-1)
+    - [Salas Públicas](#salas-p%C3%BAblicas-1)
+    - [Salas Privadas](#salas-privadas-1)
+    - [Pantalla de Configuración](#pantalla-de-configuraci%C3%B3n-1)
+    - [Pantalla de Juego](#pantalla-de-juego-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -250,7 +251,7 @@ Estos son algunos de los escenarios generados aleatoriamente.
 
 ### Pantallas e interfaces de usuario versión escritorio
 
-### Pantalla Menú Principal
+#### Pantalla Menú Principal
 
 <p align="center">
   <img src="https://gyazo.com/e5d8eac019f2b515a49ad14a3498d875.png" width="600">
@@ -269,7 +270,7 @@ Estos son algunos de los escenarios generados aleatoriamente.
 
 
 
-### Pantalla de Créditos
+#### Pantalla de Créditos
 
 <p align="center">
   <img src="https://gyazo.com/6a4d5070aa37c71cb888ab7fcbd9455d.png" width="600">
@@ -279,7 +280,7 @@ Estos son algunos de los escenarios generados aleatoriamente.
 
 <p>El usuario podrá navegar hacia la pantalla del Menú Principal o de Créditos</p>
 
-### Salas Públicas
+#### Salas Públicas
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/43583536/124349189-474f2280-dbee-11eb-9aee-e81beb66a86e.JPG" width="600">
@@ -294,7 +295,7 @@ hay sufiecientes jugadores comenzará una cuenta atrás tras la que empezará la
 
 <p>El usuario podrá abandonar la sala para volver al Menú Principal y navegar hacia la pantalla de Créditos o Ajustes</p>
 
-### Salas Privadas
+#### Salas Privadas
 
 <p align="center">
     <img src="https://user-images.githubusercontent.com/43583536/124350036-88493600-dbf2-11eb-9ad3-013823d89ed9.JPG" width="600">
@@ -308,7 +309,7 @@ hay sufiecientes jugadores comenzará una cuenta atrás tras la que empezará la
  en el caso de que el usuario sea el Host tendrá activo el botón EMPEZAR para comenzar la partida cuando desee</p>
 
 
-### Pantalla de Configuración
+#### Pantalla de Configuración
 
 <p align="center">
   <img src="https://gyazo.com/5cf3e245bb48969e6c28a27f9411fa66.png" width="600">
@@ -321,7 +322,7 @@ las diferentes acciones de la partida (Arma Principal, Arma Secundaria, Fijar En
 Pausa, Acelerar, Marcha Atrás, Rotar el Tanque hacia la Derecha y Rotar el Tanque hacia la Izquierda) y navegar
 hacia la pantalla de Menú Principal o Créditos</p>
 
-### Pantalla de Juego
+#### Pantalla de Juego
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/43583536/124350551-9482c280-dbf5-11eb-982a-0c0f067e707d.JPG" width="600"/>
@@ -347,7 +348,7 @@ que siguen vivos pudiendo alternar entre todas ellas</p>
 
 ### Pantallas e interfaces de usuario versión móvil
 
-### Pantalla Menú Principal
+#### Pantalla Menú Principal
 
 <p align="center">
   <img src="https://gyazo.com/45b424b5f6e0c5c3deb142094bfecba0.png" width="600">
@@ -362,7 +363,7 @@ que siguen vivos pudiendo alternar entre todas ellas</p>
 * Unirse a una partida privada
 * Navegar hacia la pantalla de Ajustes o de Créditos
 
-### Pantalla de Créditos
+#### Pantalla de Créditos
 
 <p align="center">
   <img src="https://gyazo.com/f65f7b23f0bf2fc5235993f84c6b2c9c.png" width="600">
@@ -372,7 +373,7 @@ que siguen vivos pudiendo alternar entre todas ellas</p>
 
 <p>El usuario podrá navegar hacia la pantalla del Menú Principal o de Créditos</p>
 
-### Salas Públicas
+#### Salas Públicas
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/43583536/124350976-fe9c6700-dbf7-11eb-8062-b30109bb5b6c.JPG" width="600">
@@ -387,7 +388,7 @@ hay sufiecientes jugadores comenzará una cuenta atrás tras la que empezará la
 
 <p>El usuario podrá abandonar la sala para volver al Menú Principal y navegar hacia la pantalla de Créditos o Ajustes</p>
 
-### Salas Privadas
+#### Salas Privadas
 
 <p align="center">
   <img src=" https://gyazo.com/f645e569e1df5a474c039b972647df19.png" width="600">
@@ -399,7 +400,7 @@ hay sufiecientes jugadores comenzará una cuenta atrás tras la que empezará la
 <p>El usuario podrá abandonar la sala para volver al Menú Principal, navegar hacia la pantalla de Créditos o Ajustes y
     en el caso de que el usuario sea el Host tendrá activo el botón EMPEZAR para comenzar la partida cuando desee</p>
 
-### Pantalla de Configuración
+#### Pantalla de Configuración
 
 <p align="center">
   <img src="https://gyazo.com/e990974374afb1059077dbf3d8eed974.png" width="600">
@@ -410,7 +411,7 @@ hay sufiecientes jugadores comenzará una cuenta atrás tras la que empezará la
 <p>El usuario podrá configurar el volumen (general, efectos de sonido y música), modificar los parámetros de las partidas
   privadas en las que sea el host y navegar hacia la pantalla de Menú Principal o Créditos</p>
 
-### Pantalla de Juego
+#### Pantalla de Juego
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/43583536/124351010-32778c80-dbf8-11eb-92a5-9a04bb8264c0.JPG" width="600">
