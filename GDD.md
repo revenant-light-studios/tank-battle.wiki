@@ -14,7 +14,9 @@
   - [Armas](#armas)
   - [Escudos](#escudos)
   - [Controles del juego](#controles-del-juego)
+- [Arte visual](#arte-visual)
   - [Nave](#nave)
+    - [Armas secundarias: Bomba de átomos](#armas-secundarias-bomba-de-%C3%A1tomos)
     - [Arma secundaria: Lanzamisiles](#arma-secundaria-lanzamisiles)
   - [Escenario](#escenario)
 - [UX/UI](#uxui)
@@ -49,7 +51,7 @@
 
 <p>El juego se plantea como un Battle Royale clásico, de 2 a 20 jugadores en una arena generada de forma aleatoria. Cada
 jugador deberá luchar por eliminar a sus enemigos y sobrevivir, solo puede quedar uno.</p>
- 
+
  <p>Se lanzan a los jugadores a la aleatoria de forma totalmente esparcida y en igualdad de condiciones, con simplemente un tanque que puede moverse y disparar.
     A lo largo de la arena se distribuirán mejoras que otorgarán ventaja a aquel jugador que la recoja (boost de velocidad, armas secundarias con más daño…). El manejo del tanque junto con la gestión de estos recursos son el factor clave para poder alcanzar la gloria y ser el último con vida. ¿Podrás serlo tú?
 </p>
@@ -81,7 +83,7 @@ https://www.epicgames.com/fortnite/es-ES/home
 ## Modelo de negocio y forma de monetización
 
 <p>Buscamos un modelo de negocios que se asemeje al "Freemium" donde se le ofrecería al usuario todo el apartado jugable
-de forma totalente gratuita y una multitud de assets: modelos, texturas y sonidos para los tanques y las armas de acceso 
+de forma totalente gratuita y una multitud de assets: modelos, texturas y sonidos para los tanques y las armas de acceso
 premium</p>
 
 <p>El videojuego contará con su propia moneda la cual únicamente se puede conseguir jugando o mediante microtransacciones</p>
@@ -90,11 +92,11 @@ premium</p>
 
 * **Oferta semanal**: Bloque semanal de assets aleatorios accesible únicamente con la moneda del juego
 
-* **SeassonPass**: Al usuario se le ofrece un bloque de assets de manera trimestral a los que solo se puede tener acceso 
+* **SeassonPass**: Al usuario se le ofrece un bloque de assets de manera trimestral a los que solo se puede tener acceso
 mediante el pase de temporada. Si no se adquiere el pase de temporada el número de assets a los que se pueden optar se
 disminuyen considerablemente.
 
-<p>Otro apartado que tenemos en cuenta para obtener financiación es el Crowfunding, donde se le ofrecerán a todos los 
+<p>Otro apartado que tenemos en cuenta para obtener financiación es el Crowfunding, donde se le ofrecerán a todos los
 usuarios que nos apoyen la beta anticipada del juego y un conjunto de skins limitadas en función del tamaño de la donación</p>
 
 **Futuras naves**
@@ -174,9 +176,11 @@ en la parte izquierda para mover el tanque y en la parte derecha para controlar 
 <p align="center">
     <img src="https://user-images.githubusercontent.com/43583536/124351010-32778c80-dbf8-11eb-92a5-9a04bb8264c0.JPG" width="600"/>
 </p>
+
 ## Arte visual
 
 El arte del videojuego tiene una fuerte inspiración en videojuegos con temática de batalla espacial como Star Wars Battlefront. Además, un patrón que se repite en el diseño tanto de la interfaz como en la nave es el fuego. Este fue añadido como seña identificativa del juego para distinguirse de lo metálico/desgastado de juegos del estilo, y de paso, darle un toque más “edgy” al diseño.
+
 ### Nave
 
 El jugador controlará un tanque de estilo hovercraft que irá flotando por la superficie. Este consta de un campo de fuerza transparente, un lanzamisiles y un cañón de disparo como armas de ataque y defensa. Se buscaron referencias de tanques espaciales como los de la franquicia de videojuegos de Star Wars. Estos son algunos ejemplos:
@@ -208,6 +212,7 @@ Finalmente, se crearon las mallas de UVs y se procedió al texturizado de la nav
 <p align="center">
   <img src="https://gyazo.com/affa11d9fd57275e651ee3e7979c0c08.png" width="600">
 </p>
+
 #### Armas secundarias: Bomba de átomos
 
 La primera arma secundaria es la bomba de átomos. Esta bomba es una granada que se fragmenta al explotar y al chocar con una superficie. Esta bomba simula un átomo que explota y sus componentes se esparcen hacia el enemigo:
@@ -333,11 +338,11 @@ hacia la pantalla de Menú Principal o Créditos</p>
 campo de fuerza y vida al lado de un mini mapa que lo ubica dentro del escenario, balas restantes hasta que se cancele el disparo
  y la salud del campo de fuerza y de la vida de los tanque enemigos que tenga en el campo de visión.</p>
 
-<p>El usuario tiene la opción de abrir la ayuda contextual donde se le recuerdan los diferentes controles y mecánicas 
+<p>El usuario tiene la opción de abrir la ayuda contextual donde se le recuerdan los diferentes controles y mecánicas
 que tiene en la partida</p>
 
 <p>También tiene la opción de abrir el menú de pausa donde podrá abandonar la aprtida sin necesidad de terminarla</p>
-<p>En el caso de que el jugador muera pasará al modo espectador donde tendrá acceso a las cámaras de los demás jugadores 
+<p>En el caso de que el jugador muera pasará al modo espectador donde tendrá acceso a las cámaras de los demás jugadores
 que siguen vivos pudiendo alternar entre todas ellas</p>
 
 ### Pantallas e interfaces de usuario versión móvil
@@ -419,8 +424,8 @@ hay sufiecientes jugadores comenzará una cuenta atrás tras la que empezará la
 
 <p>Al usuario se le muestra información acerca de los jugadores que quedan vivos en la partida, el estado de salud de su
 campo de fuerza y vida al lado de un mini mapa que lo ubica dentro del escenario, balas restantes hasta que se cancele el disparo
- y la salud del campo de fuerza y de la vida de los tanque enemigos que tenga en el campo de visión. 
- También tiene distribuidos a lo largo de la parte baja-media de la pantalla los botones con los que podrá abrir la ayuda 
+ y la salud del campo de fuerza y de la vida de los tanque enemigos que tenga en el campo de visión.
+ También tiene distribuidos a lo largo de la parte baja-media de la pantalla los botones con los que podrá abrir la ayuda
  contextual, la pausa, fijar a un enemigo y disparar las armas.</p>
 
 <p>Para activar el joystick de movimiento el usuario deberá pulsar cualquier parte de la mitad izquierda
@@ -430,6 +435,5 @@ de la pantalla, mientras que para activar el de apuntado, debera pulsar la parte
 
 <p>En el menú de pausa podrá abandonar la partida sin necesidad de terminarla.</p>
 
-<p>En el caso de que el jugador muera pasará al modo espectador donde tendrá acceso a las cámaras de los demás jugadores 
+<p>En el caso de que el jugador muera pasará al modo espectador donde tendrá acceso a las cámaras de los demás jugadores
 que siguen vivos pudiendo alternar entre todas ellas</p>
-
