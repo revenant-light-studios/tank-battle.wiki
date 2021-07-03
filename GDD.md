@@ -3,6 +3,36 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
+- [Visión general](#visi%C3%B3n-general)
+  - [Concepto](#concepto)
+  - [Resumen de las mecánicas base](#resumen-de-las-mec%C3%A1nicas-base)
+  - [Plataformas](#plataformas)
+  - [Influencia](#influencia)
+- [Modelo de negocio y forma de monetización](#modelo-de-negocio-y-forma-de-monetizaci%C3%B3n)
+- [Historia / contexto](#historia--contexto)
+- [Gameplay](#gameplay)
+  - [Armas](#armas)
+  - [Escudos](#escudos)
+  - [Controles del juego](#controles-del-juego)
+  - [Nave](#nave)
+    - [Arma secundaria: Lanzamisiles](#arma-secundaria-lanzamisiles)
+  - [Escenario](#escenario)
+- [UX/UI](#uxui)
+  - [Pantallas e interfaces de usuario versión escritorio](#pantallas-e-interfaces-de-usuario-versi%C3%B3n-escritorio)
+  - [Pantalla Menú Principal](#pantalla-men%C3%BA-principal)
+  - [Pantalla de Créditos](#pantalla-de-cr%C3%A9ditos)
+  - [Salas Públicas](#salas-p%C3%BAblicas)
+  - [Salas Privadas](#salas-privadas)
+  - [Pantalla de Configuración](#pantalla-de-configuraci%C3%B3n)
+  - [Pantalla de Juego](#pantalla-de-juego)
+  - [Pantallas e interfaces de usuario versión móvil](#pantallas-e-interfaces-de-usuario-versi%C3%B3n-m%C3%B3vil)
+  - [Pantalla Menú Principal](#pantalla-men%C3%BA-principal-1)
+  - [Pantalla de Créditos](#pantalla-de-cr%C3%A9ditos-1)
+  - [Salas Públicas](#salas-p%C3%BAblicas-1)
+  - [Salas Privadas](#salas-privadas-1)
+  - [Pantalla de Configuración](#pantalla-de-configuraci%C3%B3n-1)
+  - [Pantalla de Juego](#pantalla-de-juego-1)
+
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Visión general
