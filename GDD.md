@@ -69,15 +69,15 @@ usuarios que nos apoyen la beta anticipada del juego y un conjunto de skins limi
 
 **Futuras naves**
 
-<p align="centre">
+<p align="center">
     <img src="https://user-images.githubusercontent.com/43583536/124351253-977fb200-dbf9-11eb-8faf-8477a91afe49.png" width="600"/>
 </p>
 
-<p align="centre">
+<p align="center">
     <img src="https://user-images.githubusercontent.com/43583536/124351292-cd249b00-dbf9-11eb-9953-4d20d0932e2b.png" width="600"/>
 </p>
 
-<p align="centre">
+<p align="center">
     <img src="https://user-images.githubusercontent.com/43583536/124351296-d3b31280-dbf9-11eb-8b0b-5b45baaca77b.png" width="600"/>
 </p>
 
