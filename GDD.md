@@ -14,6 +14,7 @@
 - [Gameplay](#gameplay)
   - [Armas](#armas)
   - [Escudos](#escudos)
+  - [PowerUps](#powerups)
   - [Controles del juego](#controles-del-juego)
 - [Arte visual](#arte-visual)
   - [Nave](#nave)
