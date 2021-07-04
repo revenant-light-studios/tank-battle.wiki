@@ -237,6 +237,22 @@ La segunda arma secundaria es el lanzamisiles. Cuando se tiene en su poder los m
        <img src="https://gyazo.com/7960eff9a33576e5bd5d2e572af8d90a.png" width="600">
 </p>
 
+#### Power-Up: Regeneración de barrera
+
+El primer power-up que se ha querido añadir es un regenerador de barrera. Visualmente esta mejora es un pequeño modelo del campo de fuerza que tiene cada nave, por lo que es muy reconocible:
+
+<p align="center">
+  <img src="https://gyazo.com/9556a5a2271158294ed5c5c29e1a8847.png" width="600">
+</p>
+
+#### Power-Up: Aumento de velocidad
+
+El segundo power-up que se ha querido añadir es un aumento de velocidad. Visualmente esta mejora es un velocímetro cuya flecha apunta a la velocidad máxima, indicando que has aumentado la velocidad considerablemente:
+
+<p align="center">
+       <img src="https://gyazo.com/b67275b4ed0ed59ec7ec17b6373ac6fd.png">
+</p>
+
 ### Escenario
 
 Estos son algunos de los escenarios generados aleatoriamente.
