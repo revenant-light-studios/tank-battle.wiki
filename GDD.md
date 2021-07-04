@@ -195,7 +195,7 @@ El jugador controlará un tanque de estilo hovercraft que irá flotando por la s
 
 Referencia 1            |  Referencia 2
 :-------------------------:|:-------------------------:
-<img src="https://gyazo.com/c3979d4b9091c1266753690821861a58.png" width="450"/> |  <img src="https://gyazo.com/7001755d252b1fa120d746466c523d68.png" width="400"/>
+<img src="https://gyazo.com/c3979d4b9091c1266753690821861a58.png" width="450"/> |  <img src="https://gyazo.com/7001755d252b1fa120d746466c523d68.jpg" width="400"/>
 
 Partiendo de esta base, se empezó abocetando la nave, creando varios diseños diferentes:
 
@@ -206,7 +206,7 @@ Partiendo de esta base, se empezó abocetando la nave, creando varios diseños d
 Después de eso, se eligió uno de los diseños anteriores para ser el definitivo. Una vez escogido, se escogió la paleta de colores y se pintó el diseño para trasladarlo más tarde a Blender para tenerlo como referencia:
 
 <p align="center">
-  <img src="https://gyazo.com/80d8bdd6147542e2eca0b64b3e0424e8.png" width="600">
+  <img src="https://gyazo.com/80d8bdd6147542e2eca0b64b3e0424e8.jpg" width="600">
 </p>
 
 Posteriormente, se empezó el modelado de la nave, siendo el modelo sin texturizado este:
@@ -263,6 +263,7 @@ Estos son algunos de los escenarios generados aleatoriamente.
 <p align="center">
   <img src="https://gyazo.com/e5d8eac019f2b515a49ad14a3498d875.png" width="600">
 </p>
+
 <p align="center">
     <img src="https://user-images.githubusercontent.com/43583536/124348779-503ef480-dbec-11eb-87c7-144aadb6377c.JPG" width="600"/>
 </p>
