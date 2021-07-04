@@ -3,6 +3,40 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
+
+- [Visión general](#visi%C3%B3n-general)
+  - [Concepto](#concepto)
+  - [Resumen de las mecánicas base](#resumen-de-las-mec%C3%A1nicas-base)
+  - [Plataformas](#plataformas)
+  - [Influencia](#influencia)
+- [Modelo de negocio y forma de monetización](#modelo-de-negocio-y-forma-de-monetizaci%C3%B3n)
+- [Historia / contexto](#historia--contexto)
+- [Gameplay](#gameplay)
+  - [Armas](#armas)
+  - [Escudos](#escudos)
+  - [PowerUps](#powerups)
+  - [Controles del juego](#controles-del-juego)
+- [Arte visual](#arte-visual)
+  - [Nave](#nave)
+    - [Armas secundarias: Bomba de átomos](#armas-secundarias-bomba-de-%C3%A1tomos)
+    - [Arma secundaria: Lanzamisiles](#arma-secundaria-lanzamisiles)
+  - [Escenario](#escenario)
+- [UX/UI](#uxui)
+  - [Pantallas e interfaces de usuario versión escritorio](#pantallas-e-interfaces-de-usuario-versi%C3%B3n-escritorio)
+    - [Pantalla Menú Principal](#pantalla-men%C3%BA-principal)
+    - [Pantalla de Créditos](#pantalla-de-cr%C3%A9ditos)
+    - [Salas Públicas](#salas-p%C3%BAblicas)
+    - [Salas Privadas](#salas-privadas)
+    - [Pantalla de Configuración](#pantalla-de-configuraci%C3%B3n)
+    - [Pantalla de Juego](#pantalla-de-juego)
+  - [Pantallas e interfaces de usuario versión móvil](#pantallas-e-interfaces-de-usuario-versi%C3%B3n-m%C3%B3vil)
+    - [Pantalla Menú Principal](#pantalla-men%C3%BA-principal-1)
+    - [Pantalla de Créditos](#pantalla-de-cr%C3%A9ditos-1)
+    - [Salas Públicas](#salas-p%C3%BAblicas-1)
+    - [Salas Privadas](#salas-privadas-1)
+    - [Pantalla de Configuración](#pantalla-de-configuraci%C3%B3n-1)
+    - [Pantalla de Juego](#pantalla-de-juego-1)
+
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Visión general
@@ -11,11 +45,18 @@
 
 "Tank battle" es un juego de combate/battle royale multijugador mediante tanques futuristas, estilo hovercraft similar a los tanques AAT de Star Wars, en un entorno desertico/lunar con reminiscencias de la superficie marciana.
 
-![node](https://static.wikia.nocookie.net/starwars/images/c/c9/AAT_BF2.png/revision/latest/scale-to-width-down/1000?cb=20170825000512|alt=AAT-Tank)
+<p align="center">
+    <img src="https://static.wikia.nocookie.net/starwars/images/c/c9/AAT_BF2.png/revision/latest/scale-to-width-down/1000?cb=20170825000512|alt=AAT-Tank" width="600"/>
+</p>
 
 ### Resumen de las mecánicas base
 
-El juego se plantea como un Battle Royale clásico, de 1 a 10 jugadores en una arena generada de forma aleatoria. Cada jugador deberá luchar por eliminar a sus enemigos al y sobrevivir, solo uno puede quedar.
+<p>El juego se plantea como un Battle Royale clásico, de 2 a 20 jugadores en una arena generada de forma aleatoria. Cada
+jugador deberá luchar por eliminar a sus enemigos y sobrevivir, solo puede quedar uno.</p>
+
+ <p>Se lanzan a los jugadores a la aleatoria de forma totalmente esparcida y en igualdad de condiciones, con simplemente un tanque que puede moverse y disparar.
+    A lo largo de la arena se distribuirán mejoras que otorgarán ventaja a aquel jugador que la recoja (boost de velocidad, armas secundarias con más daño…). El manejo del tanque junto con la gestión de estos recursos son el factor clave para poder alcanzar la gloria y ser el último con vida. ¿Podrás serlo tú?
+</p>
 
 ### Plataformas
 
@@ -43,11 +84,46 @@ https://www.epicgames.com/fortnite/es-ES/home
 
 ## Modelo de negocio y forma de monetización
 
-> ***TODO: redactar***
+<p>Buscamos un modelo de negocios que se asemeje al "Freemium" donde se le ofrecería al usuario todo el apartado jugable
+de forma totalente gratuita y una multitud de assets: modelos, texturas y sonidos para los tanques y las armas de acceso
+premium</p>
+
+<p>El videojuego contará con su propia moneda la cual únicamente se puede conseguir jugando o mediante microtransacciones</p>
+
+<p>El usuario podrá acceder a ese apartado estético de dos formas:</p>
+
+* **Oferta semanal**: Bloque semanal de assets aleatorios accesible únicamente con la moneda del juego
+
+* **SeassonPass**: Al usuario se le ofrece un bloque de assets de manera trimestral a los que solo se puede tener acceso
+mediante el pase de temporada. Si no se adquiere el pase de temporada el número de assets a los que se pueden optar se
+disminuyen considerablemente.
+
+<p>Otro apartado que tenemos en cuenta para obtener financiación es el Crowfunding, donde se le ofrecerán a todos los
+usuarios que nos apoyen la beta anticipada del juego y un conjunto de skins limitadas en función del tamaño de la donación</p>
+
+**Futuras naves**
+
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/43583536/124351253-977fb200-dbf9-11eb-8faf-8477a91afe49.png" width="600"/>
+</p>
+
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/43583536/124351292-cd249b00-dbf9-11eb-9953-4d20d0932e2b.png" width="600"/>
+</p>
+
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/43583536/124351296-d3b31280-dbf9-11eb-8b0b-5b45baaca77b.png" width="600"/>
+</p>
+
+**Modelo de lienzo**
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/43583536/124348406-0ead4a00-dbea-11eb-9c91-5743c73377fe.JPG" width="600">
+</p>
 
 ## Historia / contexto
 
-> ***TODO: redactar***
+Año estelar 3216, el universo vive en paz y armonía. Las viejas disputas entre especies por gobernar la galaxia son ya un recuerdo. Todo gracias a **Tank Battle**. Cada 10 años los campeones de cada facción disputan la supremacía de su especie en una batalla a muerte. Solo un superviviente conseguirá el premio.
 
 ## Gameplay
 
@@ -58,13 +134,19 @@ https://www.epicgames.com/fortnite/es-ES/home
 * **Armas secundarias**: se pueden recoger en la arena de juego. En primera fase se dispondrá de dos tipos de armas secundarias:
   * **Misiles**: Misiles guiados por calor. Persiguen al tanque asignado hasta que impactan contra este. No evitan obstáculos.
 
-  * **Bombas de fragmentación**: Bomba de neutrones que se fragmenta en pequeñas bombas que se despliegan en un arco de 365º. Dispone de una mira que permite calibrar la distancia que alcanzarán las bombas fragmentadas.
+  * **Bombas de átomos**: Bomba de neutrones que se fragmenta en pequeñas bombas que se despliegan en un arco de 365º. Dispone de una mira que permite calibrar la distancia que alcanzarán las bombas fragmentadas.
 
 ### Escudos
 
 * **Campo de fuerza**: el primer escudo defensivo del tanque es su campo de fuerza. Se extiende en forma de cúpula alrededor del tanque y lo protege contra todo tipo de amenazas. Una vez que se agota, por los disparos recibidos, no se regenera.
 
 * **Chasis reforzado**: el chasis está reforzado contra impactos de armas. Puede recibir un número de disparos limitado que depende del tipo de arma empleada. Una vez que se destruye, el tanque es vulnerable a cualquier impacto.
+
+### PowerUps
+
+* **Duplicador de Velocidad**: se duplica por dos la velocidad del tanque durante 30 segundos
+
+* **Escudo**: recupera el escudo completo del tanque
 
 ### Controles del juego
 
@@ -99,12 +181,13 @@ En dispositivos desktop también existe la posibilidad de controlar el tanque co
 
 En dispositivos móviles y tabletas el juego se controla mediante dos joysticks virtuales,
 en la parte izquierda para mover el tanque y en la parte derecha para controlar la torreta. Así mismo hay en la parte derecha del interfaz botones para disparar el arma principal, el arma secundaria y fijar el tanque enemigo. También hay botones en la parte izquierda del interfaz para obtener la ayuda de controles y para acceder al menú de pausa.
-
-![mobile-controls](https://user-images.githubusercontent.com/5584976/123794260-f1733580-d8e2-11eb-942a-254bc4c67447.png)
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/43583536/124351010-32778c80-dbf8-11eb-92a5-9a04bb8264c0.JPG" width="600"/>
+</p>
 
 ## Arte visual
 
-El arte del videojuego tiene una fuerte inspiración en videojuegos con temática de batalla espacial como Star Wars Battlefront. Además, un patrón que se repite en el diseño tanto de la interfaz como en la nave es el fuego. Este fue añadido como seña identificativa del juego para distinguirse de lo metálico/desgastado de juegos del estilo, y de paso, darle un toque más “edgy” al diseño. 
+El arte del videojuego tiene una fuerte inspiración en videojuegos con temática de batalla espacial como Star Wars Battlefront. Además, un patrón que se repite en el diseño tanto de la interfaz como en la nave es el fuego. Este fue añadido como seña identificativa del juego para distinguirse de lo metálico/desgastado de juegos del estilo, y de paso, darle un toque más “edgy” al diseño.
 
 ### Nave
 
@@ -156,78 +239,210 @@ La segunda arma secundaria es el lanzamisiles. Cuando se tiene en su poder los m
 
 ### Escenario
 
+Estos son algunos de los escenarios generados aleatoriamente.
+
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/5584976/123842726-63fb0a00-d911-11eb-8cc3-8d45a6791d1e.png" width="600">
+</p>
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/5584976/123842732-65c4cd80-d911-11eb-9da8-1f2fd41f586e.png" width="600">
+</p>
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/5584976/123842737-665d6400-d911-11eb-93b4-ae1f82f28fa1.png" width="600">
+</p>
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/5584976/123842738-66f5fa80-d911-11eb-8f57-cb32a2484e85.png" width="600">
+</p>
 
 ## UX/UI
 
 ### Pantallas e interfaces de usuario versión escritorio
 
-### Pantalla Menú Principal
+#### Pantalla Menú Principal
 
 <p align="center">
   <img src="https://gyazo.com/e5d8eac019f2b515a49ad14a3498d875.png" width="600">
 </p>
 
 <p align="center">
-    <img src="https://gyazo.com/7dfb2d2ca360d4218f7da38040d45378.png" width="600">
+    <img src="https://user-images.githubusercontent.com/43583536/124348779-503ef480-dbec-11eb-87c7-144aadb6377c.JPG" width="600"/>
 </p>
+<p>Se muestran las principales acciones y datos del jugador relacionadas con el juego en línea</p>
 
-### Pantalla de Créditos
+<p>El usuario podrá realizar las siguientes acciones:</p>
+
+* Asignarse un nombre con el que los demás jugadores podrán identificarle en las partidas
+* Seleccionar la partida (privada o pública)
+* Unirse a una partida privada
+* Navegar hacia la pantalla de Ajustes o de Créditos
+
+
+
+#### Pantalla de Créditos
 
 <p align="center">
   <img src="https://gyazo.com/6a4d5070aa37c71cb888ab7fcbd9455d.png" width="600">
 </p>
 
-### Salas
+<p>Se muestran al usuario todos los miembros del equipo y las tareas que han desarrollado en la creación del juego</p>
+
+<p>El usuario podrá navegar hacia la pantalla del Menú Principal o de Créditos</p>
+
+#### Salas Públicas
 
 <p align="center">
-  <img src="https://gyazo.com/ecd920ac448c186437cec13e6086c6c9.png" width="600">
+  <img src="https://user-images.githubusercontent.com/43583536/124349189-474f2280-dbee-11eb-9aee-e81beb66a86e.JPG" width="600">
 </p>
 
-### Pantalla de Configuración
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/43583536/124349231-706fb300-dbee-11eb-88c3-b6a73baf8fba.JPG" width="600"/>
+</p>
+
+<p>Se muestran en una lista los nombres de todos los jugadores que estén conectados a esa partida que va a comenzar. Cuando en la sala
+hay sufiecientes jugadores comenzará una cuenta atrás tras la que empezará la partida </p>
+
+<p>El usuario podrá abandonar la sala para volver al Menú Principal y navegar hacia la pantalla de Créditos o Ajustes</p>
+
+#### Salas Privadas
+
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/43583536/124350036-88493600-dbf2-11eb-9ad3-013823d89ed9.JPG" width="600">
+</p>
+
+<p>Se muestran en una lista los nombres de todos los jugadores que estén conectados a esa partida que va a comenzar además
+ del código de la partida para poder unirse. En el caso de que el usuario sea el host le aparecerán los ajustes de la partid
+ (Dummies y Número de Armas) para personalizarlos</p>
+
+<p>El usuario podrá abandonar la sala para volver al Menú Principal, navegar hacia la pantalla de Créditos o Ajustes y
+ en el caso de que el usuario sea el Host tendrá activo el botón EMPEZAR para comenzar la partida cuando desee</p>
+
+
+#### Pantalla de Configuración
 
 <p align="center">
   <img src="https://gyazo.com/5cf3e245bb48969e6c28a27f9411fa66.png" width="600">
 </p>
 
-### Pantalla de Juego
+<p>Se muestran los principales ajustes del juego</p>
+
+<p>El usuario podrá configurar el volumen (general, efectos de sonido y música) y personalizar las teclas asignadas para
+las diferentes acciones de la partida (Arma Principal, Arma Secundaria, Fijar Enemigo, Abrir Ayuda, Abrir
+Pausa, Acelerar, Marcha Atrás, Rotar el Tanque hacia la Derecha y Rotar el Tanque hacia la Izquierda) y navegar
+hacia la pantalla de Menú Principal o Créditos</p>
+
+#### Pantalla de Juego
 
 <p align="center">
-  <img src="https://gyazo.com/cb8a10e11f07dea4a6ddb1c540080fae.png" width="600">
+  <img src="https://user-images.githubusercontent.com/43583536/124350551-9482c280-dbf5-11eb-982a-0c0f067e707d.JPG" width="600"/>
 </p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/43583536/124350539-83d24c80-dbf5-11eb-95cd-99da18b0ab2f.JPG" width="600"/>
+</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/43583536/124350501-538aae00-dbf5-11eb-8354-d839723a04f4.JPG" width="600"/>
+</p>
+
+
+<p>Al usuario se le muestra información acerca de los jugadores que quedan vivos en la partida, el estado de salud de su
+campo de fuerza y vida al lado de un mini mapa que lo ubica dentro del escenario, balas restantes hasta que se cancele el disparo
+ y la salud del campo de fuerza y de la vida de los tanque enemigos que tenga en el campo de visión.</p>
+
+<p>El usuario tiene la opción de abrir la ayuda contextual donde se le recuerdan los diferentes controles y mecánicas
+que tiene en la partida</p>
+
+<p>También tiene la opción de abrir el menú de pausa donde podrá abandonar la aprtida sin necesidad de terminarla</p>
+<p>En el caso de que el jugador muera pasará al modo espectador donde tendrá acceso a las cámaras de los demás jugadores
+que siguen vivos pudiendo alternar entre todas ellas</p>
 
 ### Pantallas e interfaces de usuario versión móvil
 
-### Pantalla Menú Principal
+#### Pantalla Menú Principal
 
 <p align="center">
   <img src="https://gyazo.com/45b424b5f6e0c5c3deb142094bfecba0.png" width="600">
 </p>
 
-### Pantalla de Créditos
+<p>Se muestran las principales acciones y datos del jugador relacionadas con el juego en línea</p>
+
+<p>El usuario podrá realizar las siguientes acciones:</p>
+
+* Asignarse un nombre con el que los demás jugadores podrán identificarle en las partidas
+* Seleccionar la partida (privada o pública)
+* Unirse a una partida privada
+* Navegar hacia la pantalla de Ajustes o de Créditos
+
+#### Pantalla de Créditos
 
 <p align="center">
   <img src="https://gyazo.com/f65f7b23f0bf2fc5235993f84c6b2c9c.png" width="600">
 </p>
 
-### Salas
+<p>Se muestran al usuario todos los miembros del equipo y las tareas que han desarrollado en la creación del juego</p>
+
+<p>El usuario podrá navegar hacia la pantalla del Menú Principal o de Créditos</p>
+
+#### Salas Públicas
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/43583536/124350976-fe9c6700-dbf7-11eb-8062-b30109bb5b6c.JPG" width="600">
+</p>
+
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/43583536/124350982-0b20bf80-dbf8-11eb-9753-980261abae12.JPG" width="600"/>
+</p>
+
+<p>Se muestran en una lista los nombres de todos los jugadores que estén conectados a esa partida que va a comenzar. Cuando en la sala
+hay sufiecientes jugadores comenzará una cuenta atrás tras la que empezará la partida </p>
+
+<p>El usuario podrá abandonar la sala para volver al Menú Principal y navegar hacia la pantalla de Créditos o Ajustes</p>
+
+#### Salas Privadas
 
 <p align="center">
   <img src=" https://gyazo.com/f645e569e1df5a474c039b972647df19.png" width="600">
 </p>
 
-### Pantalla de Configuración
+<p>Se muestran en una lista los nombres de todos los jugadores que estén conectados a esa partida que va a comenzar además
+    del código de la partida para poder unirse.</p>
+
+<p>El usuario podrá abandonar la sala para volver al Menú Principal, navegar hacia la pantalla de Créditos o Ajustes y
+    en el caso de que el usuario sea el Host tendrá activo el botón EMPEZAR para comenzar la partida cuando desee</p>
+
+#### Pantalla de Configuración
 
 <p align="center">
   <img src="https://gyazo.com/e990974374afb1059077dbf3d8eed974.png" width="600">
 </p>
 
-### Pantalla de Juego
+<p>Se muestran los principales ajustes del juego</p>
+
+<p>El usuario podrá configurar el volumen (general, efectos de sonido y música), modificar los parámetros de las partidas
+  privadas en las que sea el host y navegar hacia la pantalla de Menú Principal o Créditos</p>
+
+#### Pantalla de Juego
 
 <p align="center">
-  <img src=" https://gyazo.com/ba623017efe77fd03c6f34bdca39a847.png" width="600">
+  <img src="https://user-images.githubusercontent.com/43583536/124351010-32778c80-dbf8-11eb-92a5-9a04bb8264c0.JPG" width="600">
+</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/43583536/124351030-4de29780-dbf8-11eb-83bd-a58682df00a0.JPG" width="600">
+</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/43583536/124351037-62bf2b00-dbf8-11eb-8b3f-78402d91ca0f.JPG" width="600">
 </p>
 
-### Pantalla de Pausa
-<p align="center">
-  <img src="https://gyazo.com/ef5fc6cabb99a82ed7238908932544a6.png" width="600">
-</p>
+<p>Al usuario se le muestra información acerca de los jugadores que quedan vivos en la partida, el estado de salud de su
+campo de fuerza y vida al lado de un mini mapa que lo ubica dentro del escenario, balas restantes hasta que se cancele el disparo
+ y la salud del campo de fuerza y de la vida de los tanque enemigos que tenga en el campo de visión.
+ También tiene distribuidos a lo largo de la parte baja-media de la pantalla los botones con los que podrá abrir la ayuda
+ contextual, la pausa, fijar a un enemigo y disparar las armas.</p>
+
+<p>Para activar el joystick de movimiento el usuario deberá pulsar cualquier parte de la mitad izquierda
+de la pantalla, mientras que para activar el de apuntado, debera pulsar la parte derecha.</p>
+
+<p>La ayuda contextual recuerda al usuario los diferentes controles y mecánicas que tiene en la partida</p>
+
+<p>En el menú de pausa podrá abandonar la partida sin necesidad de terminarla.</p>
+
+<p>En el caso de que el jugador muera pasará al modo espectador donde tendrá acceso a las cámaras de los demás jugadores
+que siguen vivos pudiendo alternar entre todas ellas</p>
