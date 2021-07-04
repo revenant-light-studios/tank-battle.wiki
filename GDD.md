@@ -20,6 +20,8 @@
   - [Nave](#nave)
     - [Armas secundarias: Bomba de átomos](#armas-secundarias-bomba-de-%C3%A1tomos)
     - [Arma secundaria: Lanzamisiles](#arma-secundaria-lanzamisiles)
+    - [Power-Up: Regeneración de barrera](#power-up-regeneraci%C3%B3n-de-barrera)
+    - [Power-Up: Aumento de velocidad](#power-up-aumento-de-velocidad)
   - [Escenario](#escenario)
 - [UX/UI](#uxui)
   - [Pantallas e interfaces de usuario versión escritorio](#pantallas-e-interfaces-de-usuario-versi%C3%B3n-escritorio)
