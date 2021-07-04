@@ -38,6 +38,11 @@
     - [Salas Privadas](#salas-privadas-1)
     - [Pantalla de Configuración](#pantalla-de-configuraci%C3%B3n-1)
     - [Pantalla de Juego](#pantalla-de-juego-1)
+- [Postmortem](#postmortem)
+  - [David María Arribas](#david-mar%C3%ADa-arribas)
+  - [Francisco Manuel González Gómez](#francisco-manuel-gonz%C3%A1lez-g%C3%B3mez)
+  - [Daniel Muñoz Serrano](#daniel-mu%C3%B1oz-serrano)
+  - [Consenso](#consenso)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -464,3 +469,54 @@ de la pantalla, mientras que para activar el de apuntado, debera pulsar la parte
 
 <p>En el caso de que el jugador muera pasará al modo espectador donde tendrá acceso a las cámaras de los demás jugadores
 que siguen vivos pudiendo alternar entre todas ellas</p>
+
+## Postmortem
+ 
+### David María Arribas  
+ 
+- ¿Qué ha ido bien?  
+  - El trabajo en equipo ha sido correcto, todos los miembros han respondido adecuadamente.
+  - El juego es muy jugable y adictivo.
+  - Se han perseguido los objetivos planteados originalmente.
+  - Estética cuidada.
+ 
+- ¿Qué se debería mejorar?
+  - Algunos detalles del videojuego se podrían haber mejorado, el multi idioma por ejemplo.
+  - A veces el stress, la prisa, nos han hecho tener que rehacer algunos elementos.
+  - Algo de falta de organización de proyecto.
+ 
+### Francisco Manuel González Gómez
+ 
+- ¿Qué ha ido bien?  
+  - Todos hemos trabajado lo suficiente para que al final de proyecto no hubiera imprevistos ni retrasos.
+  - Se ha conseguido un juego bastante disfrutable para jugar entre amigos, el objetivo habitual para un juego multijugador
+  - Ha sido un acierto optar por una estética más simple y enfocarnos en la jugabilidad.
+  - El resultado final del videojuego es bastante parecido a lo que buscábamos, tanto a nivel visual como de jugabilidad.
+ 
+- ¿Qué se debería mejorar?
+  - No se han podido explotar al máximo las redes sociales, en parte ocasionado por la falta de interacción con otros grupos de trabajo.
+  - Quizás se ha ido dejando un poco de lado el peso del proyecto, sobre todo los primeros meses del segundo cuatrimestre.
+  - El uso de Trello para la organización al final ha sido casi inexistente, nos hemos ido guiando nosotros mismos, pero no se ha actualizado esta herramienta de organización.
+ 
+### Daniel Muñoz Serrano
+ 
+- ¿Qué ha ido bien?  
+  - La comunicación entre los componentes del grupo ha sido muy buena, siempre que se necesitara ayuda en cualquier aspecto de la práctica había alguien dispuesto a ayudar
+  - La idea del juego se dejó zanjada al principio lo que facilitó la hora de desarrollarlo
+  - El resultado final se asemeja muchísimo a la propuesta inicial
+  - Las fechas límite de los objetivos se han ido cumpliendo a tiempo en su gran mayoría
+ 
+- ¿Qué se debería mejorar?
+  - La guía de trello no se ha utilizado apenas, se marcaban los objetivos, pero no ha habido un seguimiento constante.
+  - Se comenzó la práctica más tarde de lo deseado ya que los primeros meses del semestre se abandonó un poco el trabajo.
+ 
+### Consenso
+ 
+- ¿Qué ha ido bien?  
+  - La comunicación entre los miembros del equipo.
+  - El juego resultante es tal y como lo esperábamos.
+  - La estética cumple los objetivos iniciales.
+ 
+- ¿Qué se debería mejorar?
+  - La organización de proyecto, hay herramientas como Trello que podrían haberse usado mejor.
+  - Haber comenzado antes a trabajar en el proyecto.
