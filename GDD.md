@@ -234,7 +234,7 @@ La primera arma secundaria es la bomba de átomos. Esta bomba es una granada que
 La segunda arma secundaria es el lanzamisiles. Cuando se tiene en su poder los misiles se pueden lanzar al enemigo si se fija el objetivo:
 
 <p align="center">
-       <img src="https://gyazo.com/7960eff9a33576e5bd5d2e572af8d90a.png">
+       <img src="https://gyazo.com/7960eff9a33576e5bd5d2e572af8d90a.png" width="600">
 </p>
 
 ### Escenario
