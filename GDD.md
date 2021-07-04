@@ -123,7 +123,7 @@ usuarios que nos apoyen la beta anticipada del juego y un conjunto de skins limi
 
 ## Historia / contexto
 
-> ***TODO: redactar***
+Año estelar 3216, el universo vive en paz y armonía. Las viejas disputas entre especies por gobernar la galaxia son ya un recuerdo. Todo gracias a **Tank Battle**. Cada 10 años los campeones de cada facción disputan la supremacía de su especie en una batalla a muerte. Solo un superviviente conseguirá el premio.
 
 ## Gameplay
 
